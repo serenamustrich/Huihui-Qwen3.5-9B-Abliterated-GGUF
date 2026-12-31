@@ -54,6 +54,10 @@ llama-server -m models/Huihui-Qwen3.5-9B-abliterated-Q4_K_M.gguf -ngl 0 -t 4 -c 
 llama-server -m models/Huihui-Qwen3.5-9B-abliterated-Q4_K_M.gguf -ngl 12 -c 4096 -np 1 -fa on -ctk q8_0 -ctv q8_0 --reasoning off --alias Huihui-Qwen3.5-9B --host 127.0.0.1 --port 8081
 ```
 
+### 发布包加载验证
+
+已在 Windows x64 上使用 llama-server（构建 13792，提交 `4ce0974e7`）进行 CPU 加载检查。使用 4 线程、4096 上下文、单并发和 `-ngl 0`，使用脚本合并后的 GGUF，本机 `/health` 返回 `{"status":"ok"}`。此检查只验证加载与服务就绪，不测 CPU 生成速度或最低内存要求。
+
 ## 调用本地服务
 
 保持启动窗口打开，在另一个终端运行以下 Python 示例。只依赖标准库。首次使用先读返回内容，再决定是否执行其中的命令。
