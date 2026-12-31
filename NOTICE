@@ -1,0 +1,6 @@
+Huihui-Qwen3.5-9B-abliterated Q4_K_M GGUF
+Base: Qwen team, Alibaba Cloud, https://huggingface.co/Qwen/Qwen3.5-9B
+Modification: huihui-ai, https://huggingface.co/huihui-ai/Huihui-Qwen3.5-9B-abliterated
+Quantized GGUF: https://huggingface.co/Abiray/Huihui-Qwen3.5-9B-abliterated-GGUF
+This mirror splits the GGUF for transport. Reassembly preserves its SHA-256.
+Distributed under Apache License 2.0. No affiliation or endorsement is implied.
